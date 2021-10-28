@@ -37,4 +37,4 @@ Models -
 
 # Dan 
 - look into jenkins faster for pipeline sooner rather than later
-- 
+- get more information regarding the covid list from product owner
