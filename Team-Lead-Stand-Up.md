@@ -33,3 +33,8 @@ Models -
  - doctor can edit and submit a diagnosis
  - testing with mockito or cucumber - behavorial testing
  - simplifying the sheet
+
+
+# Dan 
+- look into jenkins faster for pipeline sooner rather than later
+- 
