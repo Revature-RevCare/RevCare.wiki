@@ -32,7 +32,8 @@ James
 
 
 # team3
-
+- Everyone researched JUnit
+- No Roadblocks
 
 
 
