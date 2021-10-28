@@ -10,30 +10,30 @@
 
 # team2
 ## Thursday
+
 Alex
 - Yesterday presented p2 and worked on setting up p3
 - Look into junit testing
-- No roadblocks
+- Setting up testing
 
 Shailendra
 - Yesterday presented p2 and worked on setting up p3
 - Look into junit testing
-- No roadblocks
+- Setting up testing
 
 Jorge
 - Yesterday presented p2 and worked on setting up p3
 - Look into junit testing
-- No roadblocks
+- Setting up testing
 
 James
 - Yesterday presented p2 and worked on setting up p3
 - Look into junit testing
-- No roadblocks
+- Setting up testing
 
 
 # team3
-- Everyone researched JUnit
-- No Roadblocks
+
 
 
 
