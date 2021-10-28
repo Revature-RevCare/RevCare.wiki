@@ -9,7 +9,7 @@
 
 
 # team2
-# Thursday
+## Thursday
 Alex
 - Yesterday presented p2 and worked on setting up p3
 - Look into junit testing
