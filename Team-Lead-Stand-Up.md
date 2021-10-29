@@ -54,3 +54,4 @@ Colby - team one finished mvc and testing but we need to know what all needs to 
 Questions for Dan -  test needs to be for services repos and controllers , code coverage - run menu show coverage data. it should pick up tests we have and point to the test package.  10 methods and 8 have tests thats considered 80%
 
 should 
+
