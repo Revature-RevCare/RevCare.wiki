@@ -1,4 +1,4 @@
- # Tuesday
+ # Thursday
 
 
 
@@ -11,3 +11,27 @@
 
 - login registration 
 todo get mvc working and start with testing.
+
+# Friday
+
+- Andy worked on p3 and studying. no road blocks portfolio.
+
+- Beels yesterday worked on p3 testing and mvc. Continue working on tests and work on portfolio. 
+
+- Sylvestre yesterday finished user testing, discuss how we are going to send to staging branch. studied micro services. started going over questions for qc. Work on portfolio. 
+
+- Colby yesterday focused on str. portfolio, work on angular section.
+
+- Jonathan worked on p3 and testing. studied and work on portfolio. look into jwt and implement. road blocks familiarize jwt and angular
+
+project 3 -
+
+testing completely done. users want to identify if we need to test controllers and repos. asking dan today
+- ask what 80% means. is based of methods or  packages?
+- everything mvc controllers are done.
+- 
+
+
+
+
+
