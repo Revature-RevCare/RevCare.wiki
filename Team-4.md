@@ -16,3 +16,26 @@ Sergio
 
 Reviewed Testing material
 Final Chart structure
+
+# Friday
+
+Albert
+
+- DB accounting 
+- Various work
+-
+
+Damola
+-Edited DB and model
+-Work on Portfolio, 
+-
+
+Ton
+- Worked on controllers
+- Play a little, setup some angular components
+-
+
+Sergio
+- Worked on tests and diagnosis form, skeleton html  for diagnosis form is ready.
+- Help with testing
+-
