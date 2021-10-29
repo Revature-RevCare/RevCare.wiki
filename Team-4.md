@@ -26,9 +26,10 @@ Albert
 -
 
 Damola
+
 -Edited DB and model
 -Work on Portfolio, 
--
+
 
 Ton
 - Worked on controllers
