@@ -80,6 +80,8 @@ Timeline - Frontend
 
 tomorrow meet at the end of the day
 
-Questions for Dan - Do we test our % based off the classes, or method /line
+Questions for Dan - Do we test our % based off the classes, or method /line - methods and lines 
+Postman testing - 
+
 
 
