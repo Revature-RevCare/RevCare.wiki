@@ -41,3 +41,26 @@ Sergio
 - Worked on tests and diagnosis form, skeleton html  for diagnosis form is ready.
 - Help with testing
 -
+
+# Monday
+
+Albert
+
+- 
+-
+
+Damola
+
+- 
+-
+
+
+Ton
+
+- 
+-
+
+Sergio
+
+- 
+-
