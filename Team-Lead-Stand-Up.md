@@ -55,3 +55,31 @@ Questions for Dan -  test needs to be for services repos and controllers , code 
 
 should 
 
+
+# Week 2
+
+# Monday
+
+Team-1 -- finish controllers login registration finish some testing. after lunch eta.
+
+Team-2 -- most of backend built/ test to be done . Jorge working on the front end
+
+Team-3 -- build out clickable prototype. for Nurses and Doctors.
+
+Team-4 -- tests done, backend done. need to switch values with doctors and nurses. Sergio made mock up on form. components.
+
+Timeline - Frontend 
+
+- james frontend
+
+- Demola jenkins
+
+- freeze 9th potential date
+
+- due date Nov 11th
+
+tomorrow meet at the end of the day
+
+Questions for Dan - Do we test our % based off the classes, or method /line
+
+
