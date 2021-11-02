@@ -46,14 +46,15 @@ Sergio
 
 Albert
 
-- 
--
+- Tests 
+- Focus on QC, Postman Testing
+- No roadblocks
 
 Damola
 
-- 
+- QCs Review
+- Program arrangement
 -
-
 
 Ton
 
