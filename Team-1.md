@@ -31,6 +31,14 @@ testing completely done. users want to identify if we need to test controllers a
 - everything mvc controllers are done.
 - 
 
+# week 2
+
+# Tuesday
+
+- project 2 deadlines friday angular functionality complete.
+
+- studying for panel
+
 
 
 
