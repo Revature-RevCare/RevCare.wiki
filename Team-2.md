@@ -41,3 +41,69 @@ James
 - worked on setting up p3 and looked into testing
 - finish making tests
 - Setting up testing
+
+# Monday 
+
+Alex
+- worked on p3 and looked into testing
+- study for QC
+- none
+
+Shailendra
+- worked on p3 and looked into testing
+- study for QC
+- none
+
+Jorge
+- worked on p3 and looked into testing
+- study for QC
+- none
+
+James
+- worked on p3 and looked into testing
+- study for QC
+- none
+
+# Tuesday
+
+Alex
+- worked on p3 and took QC
+- work on p3
+- none
+
+Shailendra
+- worked on p3 and took QC
+- work on p3
+- none
+
+Jorge
+- worked on p3 and took QC
+- work on p3
+- none
+
+James
+- worked on p3 and took QC
+- work on p3
+- none
+
+# Wednesday
+
+Alex
+- worked on p3
+- work on p3
+- none
+
+Shailendra
+- worked on p3
+- work on p3
+- none
+
+Jorge
+- worked on p3
+- work on p3
+- none
+
+James
+- worked on p3
+- work on p3
+- none
