@@ -106,6 +106,22 @@ Anthony active forms old patient forms active forms
 Nurse form popup - james.
 
 
+# COE Meeting 
+- login reg angualr done backend 90% complete
+
+team 2 
+tests off postman, integrating angular with team 3 and 4.
+
+team 3 
+handling doctor and nurses profile, has a clickable prototype
+
+figured out why they weren't displaying
+
+team 4 
+patient diag, backend and tests done. working on angular, talked about delegating to other teams. 
+
+
+
 
 
 
