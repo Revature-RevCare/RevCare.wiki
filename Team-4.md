@@ -65,3 +65,40 @@ Sergio
 
 - 
 -
+
+# Tuesday
+
+Albert
+
+- 
+
+Damola
+
+- 
+
+Ton
+
+- 
+
+Sergio
+
+- 
+
+# Wednesday
+
+Albert
+
+- 
+
+Damola
+
+- 
+
+Ton
+
+- 
+
+Sergio
+
+- 
+
