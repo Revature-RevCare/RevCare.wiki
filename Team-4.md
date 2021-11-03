@@ -84,21 +84,26 @@ Sergio
 
 - 
 
+
 # Wednesday
 
 Albert
 
-- 
+- Talk with group 3 about Nurse form and Covid verification
+- Use Covid form to send over initial nurse form
 
 Damola
 
-- 
+- Work on Diagnosis form
+-
 
 Ton
 
-- 
+- Prepare for 1 on 1
+- Focus on project
 
 Sergio
 
-- 
+- Went to project 2 to review for talking points
+- Work on doctor form 
 
