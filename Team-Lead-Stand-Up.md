@@ -83,5 +83,30 @@ tomorrow meet at the end of the day
 Questions for Dan - Do we test our % based off the classes, or method /line - methods and lines 
 Postman testing - 
 
+# Wednesday
+
+Team -1  -- Spring security auth, session management and jwt token is being a pain. trying to implement.
+
+Team -2 -- testing 
+
+Team -3 team 3 working on old patient info in angular. 
+
+Team -4 
+
+
+RevCare -
+spring security
+
+Styling
+
+angular forms for nurse and doctor update -Demola
+
+Anthony active forms old patient forms active forms
+
+Nurse form popup - james.
+
+
+
+
 
 
