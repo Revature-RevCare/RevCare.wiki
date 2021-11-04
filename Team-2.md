@@ -107,3 +107,25 @@ James
 - worked on p3
 - work on p3
 - none
+
+# Thursday
+
+Alex
+- worked on p3
+- work on p3
+- none
+
+Shailendra
+- worked on p3
+- work on p3
+- none
+
+Jorge
+- worked on p3
+- work on p3
+- none
+
+James
+- worked on p3
+- work on p3
+- none
