@@ -39,6 +39,19 @@ testing completely done. users want to identify if we need to test controllers a
 
 - studying for panel
 
+# Thursday
+
+Beels - yesterday worked on controller tests. Controller tests, infosis. recovering been running into an error for getting a test to work. 
+
+Sylvestre - working on frontend and get it continued in the backend.
+
+Jonathan - finished the back end for spring security. Plan on working with the group to connecting the front and backend
+
+Andy - plan on continuing to work till front end is done. just making sure front end connects to backend
+
+Colby - finished backend spring security, plan on getting staging completed. working for frontend jwt.
+
+
 
 
 
