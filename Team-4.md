@@ -107,3 +107,27 @@ Sergio
 - Went to project 2 to review for talking points
 - Work on doctor form 
 
+# Thursday
+
+Albert
+
+-
+-
+
+Damola
+
+-Study for Panel
+-
+
+Ton
+
+- Study for Panel
+-
+
+Sergio
+
+-Studied for Panel
+-
+
+Reviewed Testing material
+Final Chart structure
