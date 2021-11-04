@@ -121,6 +121,29 @@ team 4
 patient diag, backend and tests done. working on angular, talked about delegating to other teams. 
 
 
+# Thursday
+
+Team -1
+We are finishing up the spring frontend today. and getting connected with everyone elses
+
+Team -2
+
+able to get into popup form. everything is good to go on staging for their portion
+
+Team -3
+
+getting styling and fixing tables
+
+
+Team -4
+
+
+adding to staging and working.
+html mockup and cleanup. then doing some combination.
+
+components done with forms need to be completed.
+
+
 
 
 
