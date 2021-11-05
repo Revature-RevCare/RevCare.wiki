@@ -129,3 +129,24 @@ James
 - worked on p3
 - work on p3
 - none
+
+# Friday
+Alex
+- worked on p3
+- work on p3 testing
+- none
+
+Shailendra
+- worked on p3
+- work on p3 testing
+- none
+
+Jorge
+- worked on p3
+- work on p3 testing
+- none
+
+James
+- worked on p3
+- work on p3 testing
+- none
