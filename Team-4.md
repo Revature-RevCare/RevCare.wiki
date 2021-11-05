@@ -136,20 +136,20 @@ Final Chart structure
 
 Albert
 
-- 
--
+- Info Sessions and studying
+- Work on html and and component
 
 Damola
 
--
--
+- Reviewed Spring yesterday
+- Assist with doctor form and component work
 
 Ton
 
-- 
--
+- Studied for 1 on 1 assessment. Prepare soft skills  
+- Will work on doctor form today
 
 Sergio
 
--
--
+- Procrastinate a little
+- Review angular and Spring
