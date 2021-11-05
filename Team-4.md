@@ -111,7 +111,7 @@ Sergio
 
 Albert
 
--
+- Prepared for the mock interview
 -
 
 Damola
@@ -131,3 +131,25 @@ Sergio
 
 Reviewed Testing material
 Final Chart structure
+
+# Friday
+
+Albert
+
+- 
+-
+
+Damola
+
+-
+-
+
+Ton
+
+- 
+-
+
+Sergio
+
+-
+-
