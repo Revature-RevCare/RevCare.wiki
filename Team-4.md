@@ -153,3 +153,25 @@ Sergio
 
 - Procrastinate a little
 - Review angular and Spring
+
+# Monday
+
+Albert
+
+- Prepared Panel, finish diagnosis form
+-
+
+Damola
+
+-Study for Panel
+-
+
+Ton
+
+- Study for Panel, Doctor form completion
+-
+
+Sergio
+
+-Studied for Panel
+-
