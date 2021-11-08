@@ -152,7 +152,7 @@ James
 - work on p3 testing
 - none
 
-# Friday
+# Monday
 
 Alex
 - studied for panels
