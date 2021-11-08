@@ -131,6 +131,7 @@ James
 - none
 
 # Friday
+
 Alex
 - worked on p3
 - work on p3 testing
@@ -149,4 +150,26 @@ Jorge
 James
 - worked on p3
 - work on p3 testing
+- none
+
+# Friday
+
+Alex
+- studied for panels
+- take panel
+- none
+
+Shailendra
+- studied for panels
+- work on p3 and study for panel
+- none
+
+Jorge
+- studied for panels
+- work on p3 and study for panel
+- none
+
+James
+- studied for panels
+- take panel
 - none
