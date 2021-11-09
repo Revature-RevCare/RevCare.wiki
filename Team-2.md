@@ -173,3 +173,25 @@ James
 - studied for panels
 - take panel
 - none
+
+# Monday
+
+Alex
+- took panel
+- work on S3 pipeline
+- none
+
+Shailendra
+- studied for panels
+- take panel
+- none
+
+Jorge
+- studied for panels
+- take panel
+- none
+
+James
+- took panel
+- work on S3 pipeline
+- none
