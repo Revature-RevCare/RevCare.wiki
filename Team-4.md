@@ -180,20 +180,20 @@ Sergio
 
 Albert
 
-- 
--
+- Worked on panel and reviewed what couldn't be answered
+- Work on documentation for services and controller
 
 Damola
 
-- 
--
+- Secret file in jenkins
+- Work on pipeline setup
 
 Ton
 
-- 
--
+- Reviewed for upcoming panel tomorrow and studied
+- Study more today
 
 Sergio
 
-- 
--
+- Frustrated about panel
+- Work on presentation
