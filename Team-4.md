@@ -163,7 +163,7 @@ Albert
 
 Damola
 
--Study for Panel
+- Study for Panel
 -
 
 Ton
@@ -173,5 +173,27 @@ Ton
 
 Sergio
 
--Studied for Panel
+- Studied for Panel
+-
+
+# Tuesday
+
+Albert
+
+- 
+-
+
+Damola
+
+- 
+-
+
+Ton
+
+- 
+-
+
+Sergio
+
+- 
 -
